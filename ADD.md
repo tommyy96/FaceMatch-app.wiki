@@ -52,7 +52,7 @@ Start MVP
 
 ### Week of July 20 ###
 
-- [ ] Finish editing/new person screen (2 days)
+- [x] Finish editing/new person screen (2 days)
 
 Finish MVP
 
