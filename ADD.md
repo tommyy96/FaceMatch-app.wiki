@@ -31,6 +31,18 @@ Edit
 
 This allows the user to change the info that was previously on that person's screen. There is a done button that updates the info and a cancel button that does not save the changes. Both buttons go back to the previously visited person. This screen is also used when creating a new person to add to the list.
 
+Quiz Selector
+
+This allows the user to select the type of quiz to perform. After choosing a quiz, the user presses a "Done" button that goes to the corresponding quiz. 
+
+Flashcard Quiz
+
+This quizzes the user with flashcards. The user is presented with a picture and has to fill in the name. If the name matches the picture, a point is awarded to the user; otherwise, no points are awarded. The user also has the option to flip over the flashcard after every question.
+
+Matching Quiz
+
+This quizzes the user by presenting a picture and up to 4 names beneath. The user then has to select the correct name. If the correct name is selected, a point will be awarded; otherwise, no points are awarded.
+
 ### View/View Controllers/Classes ###
 
 PersonListViewController
@@ -38,6 +50,12 @@ PersonListViewController
 PersonViewController
 
 EditPersonViewController
+
+QuizSelectorViewController
+
+FlashcardQuizViewController
+
+MatchingQuizViewController
 
 ### Data Models ###
 
