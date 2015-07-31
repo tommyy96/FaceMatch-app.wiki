@@ -96,4 +96,5 @@ Test app with 10 people
 ### Week of August 3 ###
 
 Polish UI
+
 User testing
