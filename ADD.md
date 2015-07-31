@@ -76,13 +76,13 @@ Finish MVP
 
 Test the app with 5 users
 
-- [ ] Talk to Steven about algorithms
+### Week of July 27 ###
 
 Start quizzing feature
 
 - [ ] Finish matching quiz (5 days)
 
-### Week of July 27 ###
+### Week of August 3 ###
 
 - [ ] Finish flashcard quiz (2 days)
 
@@ -93,7 +93,7 @@ Finish quizzing feature
 
 Test app with 10 people
 
-### Week of August 3 ###
+### Week of August 10 ###
 
 Polish UI
 
