@@ -84,19 +84,16 @@ Start quizzing feature
 
 ### Week of July 27 ###
 
-- [ ] Finish flashcard quiz (5 days)
+- [ ] Finish flashcard quiz (2 days)
+
+Finish quizzing feature
+
+- [ ] Design UI (paper prototype) (1 day)
+- [ ] UI Colors and more detailed designs (1 day)
 
 Test app with 10 people
 
 ### Week of August 3 ###
 
-Finish quizzing feature
-
-Start adding basic instructions
-
-- [ ] Add instructions for adding people to the list (3 days)
-- [ ] Add instructions for quizzes (3 days)
-
-Finish basic instructions
-
 Polish UI
+User testing
