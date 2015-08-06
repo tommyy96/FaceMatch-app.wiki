@@ -21,7 +21,7 @@ None so far
 
 People List
 
-This is a list of people and is the first screen of the app. There is a button at the top to add a new person to the list. Tapping on a person in the list goes to a person screen while tapping the new person button goes to the new contact screen.
+This is a list of people and is the first screen of the app. There is a button at the top to add a new person to the list. Tapping on a person in the list goes to a person screen while tapping the new person button goes to the new contact screen. There is also a button to go to the quiz selector screen.
 
 Person
 
@@ -33,7 +33,7 @@ This allows the user to change the info that was previously on that person's scr
 
 Quiz Selector
 
-This allows the user to select the type of quiz to perform. After choosing a quiz, the user presses a "Done" button that goes to the corresponding quiz. 
+This allows the user to select the type of quiz to perform. After choosing a quiz, the user presses a "Select" button that goes to the corresponding quiz. The user will not be allowed to choose a quiz if there are less than 2 people in the People List.
 
 Flashcard Quiz
 
@@ -42,6 +42,14 @@ This quizzes the user with flashcards. The user is presented with a picture and 
 Matching Quiz
 
 This quizzes the user by presenting a picture and up to 4 names beneath. The user then has to select the correct name. If the correct name is selected, a point will be awarded; otherwise, no points are awarded.
+
+After Question
+
+This screen shows up after the user answers every question and shows if the question was answered correctly or incorrectly, the total number of points gained so far in the quiz and has a next question button that goes to the next question.
+
+End of Quiz
+
+This screen shows the total number of points earned in the quiz. It then has a button to bring the user back to the People List.
 
 ### View/View Controllers/Classes ###
 
@@ -56,6 +64,10 @@ QuizSelectorViewController
 FlashcardQuizViewController
 
 MatchingQuizViewController
+
+AfterQuestionViewController
+
+FinishedQuizViewController
 
 ### Data Models ###
 
@@ -84,7 +96,7 @@ Start quizzing feature
 
 ### Week of August 3 ###
 
-- [ ] Finish flashcard quiz (2 days)
+- [x] Finish naming quiz (2 days)
 
 Finish quizzing feature
 
