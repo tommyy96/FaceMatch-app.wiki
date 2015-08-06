@@ -92,7 +92,7 @@ Test the app with 5 users
 
 Start quizzing feature
 
-- [ ] Finish matching quiz (5 days)
+- [x] Finish matching quiz (5 days)
 
 ### Week of August 3 ###
 
