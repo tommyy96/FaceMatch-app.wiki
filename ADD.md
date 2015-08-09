@@ -100,8 +100,8 @@ Start quizzing feature
 
 Finish quizzing feature
 
-- [ ] Design UI (paper prototype) (1 day)
-- [ ] UI Colors and more detailed designs (1 day)
+- [x] Design UI (paper prototype) (1 day)
+- [x] UI Colors and more detailed designs (1 day)
 
 Test app with 10 people
 
